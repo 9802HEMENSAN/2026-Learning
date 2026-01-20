@@ -26,3 +26,12 @@ The rendered page is the output screen of our HTML Document which is the page di
 -> Web Browser(client) requests websites like www.codewithharry.com from the web server.
 -> Web server in return sends HTML, CSS, and JavaScript files to it.
 -> HTML, CSS, and JavaScript files are parsed by a web browser which is responsible for showing you a beautiful website.
+
+**How does a browser work?**
+A web browser plays a crucial role in parsing and rendering HTML code to the client. A web browser is a complex program that performs many tasks behind the scenes. Here's a summary of how it works:
+
+*) A browser is an application that reads HTML documents and displays them as web pages. Browsers can't access the content directly from where it's stored; this is where servers come into play.
+*) A server acts as an intermediary, listening to browser requests and fulfilling them by delivering the HTML document to the browser.
+*) Web browsers perform two main tasks: parsing and rendering.
+*) During the parsing stage, the browser receives raw bytes, which are converted into characters. These characters are then converted into tokens, which in turn are transformed into nodes. These nodes are organized into a tree-like data structure known as the DOM (Document Object Model).
+*) Once the DOM tree is constructed, the browser moves on to the rendering stage. At this point, each node in the DOM tree is rendered and displayed on the screen.
